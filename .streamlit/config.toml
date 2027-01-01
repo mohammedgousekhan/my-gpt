@@ -1,0 +1,21 @@
+[theme]
+primaryColor = "#4a3aa7"
+baseRadius = "large"
+
+[server]
+maxUploadSize = 10
+maxMessageSize = 50
+enableXsrfProtection = true
+enableCORS = true
+enableStaticServing = false
+runOnSave = false
+
+[global]
+developmentMode = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"

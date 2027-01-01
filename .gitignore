@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*secrets.toml*
+!secrets.toml.example
+*.env
+env.txt
+.streamlit/*
+!.streamlit/config.toml
+*.pem
+*.key
+# Private data
+*.db
+*.db-*
+*.sqlite
+*.csv
+!sample_sales.csv
+*.xlsx
+*.docx
+*.pdf
+*.zip
+*.log
+# Local files
+.venv/
+__pycache__/
+.vscode/
